@@ -1,0 +1,14 @@
+.git
+node_modules
+.env
+.env.*
+npm-debug.log*
+README.md
+.npmrc
+*.pem
+*.key
+secrets/
+*.p12
+*.pfx
+*.swp
+*~

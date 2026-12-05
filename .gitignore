@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+npm-debug.log*
+.DS_Store
+.npmrc
+*.pem
+*.key
+secrets/
+*.p12
+*.pfx
+*.swp
+*~

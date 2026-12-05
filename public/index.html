@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#181818">
+  <title>Шоурум брендовой одежды — Нижний Новгород</title>
+  <meta name="description" content="Шоурум брендовой одежды в Нижнем Новгороде, ул. Максима Горького, 76, 1 этаж. Коллекция, лукбук и маршрут до шоурума.">
+  <meta property="og:site_name" content="Шоурум брендовой одежды">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Шоурум брендовой одежды — Нижний Новгород">
+  <meta property="og:description" content="Нижний Новгород, ул. Максима Горького, 76, 1 этаж. Коллекция, лукбук и маршрут.">
+  <meta property="og:image" content="/images/hero.webp">
+  <meta property="og:image:alt" content="Модель в чёрном жакете у бетонной стены">
+  <!-- public-url -->
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+  <script defer src="/js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <div class="loader" hidden aria-hidden="true"><span>Шоурум<span class="accent">.</span></span><i></i></div>
+  <div class="cursor" hidden aria-hidden="true"></div>
+  <header class="header" id="top">
+    <a class="logo" href="#top" aria-label="Шоурум брендовой одежды, наверх">Шоурум<span class="accent">.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Меню <span aria-hidden="true">+</span></button>
+    <nav id="primary-nav" aria-label="Основная навигация">
+      <a href="#collection">Коллекция</a>
+      <a href="#about">О шоуруме</a>
+      <a href="#lookbook">Лукбук</a>
+      <a class="nav-contact" href="#contacts">Контакты <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <picture class="hero-photo">
+        <source media="(max-width: 650px)" srcset="/images/hero-mobile.webp">
+        <img src="/images/hero.webp" alt="" width="1536" height="1024" fetchpriority="high">
+      </picture>
+      <div class="hero-content">
+        <p class="eyebrow hero-reveal"><span class="dot"></span> Нижний Новгород</p>
+        <h1 id="hero-title"><span><b class="hero-reveal">Шоурум</b></span> <span><b class="hero-reveal">брендовой</b></span> <span><b class="hero-reveal">одежды</b></span></h1>
+        <div class="hero-bottom hero-reveal">
+          <a class="button magnetic" href="#collection">Смотреть коллекцию <span aria-hidden="true">↘</span></a>
+          <p>Линия формы <span>Коллекция 01</span></p>
+        </div>
+      </div>
+    </section>
+    <section id="collection" class="section wrap" aria-labelledby="collection-title">
+      <div class="section-head">
+        <div><p class="eyebrow"><span class="dot"></span> Коллекция 01</p><h2 id="collection-title" data-reveal>Линия формы</h2></div>
+        <p>Четыре модели из коллекции: жакет, футболка, брюки и сумка.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Категории коллекции" hidden>
+        <button type="button" data-category="all" aria-pressed="true">Все вещи</button>
+        <button type="button" data-category="outerwear" aria-pressed="false">Верхняя одежда</button>
+        <button type="button" data-category="tees" aria-pressed="false">Футболки</button>
+        <button type="button" data-category="trousers" aria-pressed="false">Брюки</button>
+        <button type="button" data-category="accessories" aria-pressed="false">Аксессуары</button>
+      </div>
+      <p class="catalog-status" role="status" hidden>Загружаем коллекцию…</p>
+      <noscript><p>Для фильтров и карточек включите JavaScript. <a href="/api/collection">Открыть список моделей</a>.</p></noscript>
+      <div class="products" id="products"></div>
+      <p class="fineprint">Модели, цены и характеристики указаны для примера.</p>
+    </section>
+    <section id="about" class="about section" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <figure class="image-frame" data-image><img src="/images/atelier.webp" alt="Рейл с тёмными жакетами в бетонном интерьере" loading="lazy" decoding="async" width="512" height="1024"></figure>
+        <div class="about-copy">
+          <p class="eyebrow"><span class="dot"></span> О шоуруме</p>
+          <h2 id="about-title" data-reveal>Форма.<br>Фактура.<br><em>Свобода.</em></h2>
+          <p>В шоуруме можно примерить одежду и рассмотреть детали кроя.</p>
+          <p>В «Линии формы» — жакет с чёткой линией плеч, широкие брюки и футболка из плотного хлопка.</p>
+        </div>
+      </div>
+    </section>
+    <section id="lookbook" class="section wrap" aria-labelledby="lookbook-title">
+      <div class="section-head">
+        <div><p class="eyebrow"><span class="dot"></span> Образы коллекции</p><h2 id="lookbook-title" data-reveal>Лукбук</h2></div>
+        <p>Два образа с брюками Line.</p>
+      </div>
+      <div class="looks">
+        <figure><div class="image-frame" data-image><img src="/images/look-01.webp" alt="Модель в тёмном костюме у бетонной лестницы" width="512" height="1024" loading="lazy" decoding="async"></div><figcaption>01 / Жакет Form и брюки Line</figcaption></figure>
+        <figure><div class="image-frame" data-image><img src="/images/look-02.webp" alt="Модель в молочной футболке и графитовых брюках" width="512" height="1024" loading="lazy" decoding="async"></div><figcaption>02 / Футболка Base и брюки Line</figcaption></figure>
+      </div>
+    </section>
+    <section id="contacts" class="contacts section" aria-labelledby="contacts-title">
+      <div class="wrap">
+        <p class="eyebrow"><span class="dot"></span> Контакты</p>
+        <h2 id="contacts-title" data-reveal>Место для<br>примерки<span class="accent">.</span></h2>
+        <div class="contact-grid">
+          <div class="contact-address">
+            <h3>Адрес</h3>
+            <address>Нижний Новгород<br>ул. Максима Горького, 76, 1 этаж</address>
+            <a class="button magnetic" href="https://yandex.ru/maps/?mode=routes&amp;rtext=~56.313553%2C43.989260">Построить маршрут <span aria-hidden="true">↗</span></a>
+          </div>
+          <iframe class="contact-map" title="Яндекс Карты — Нижний Новгород, ул. Максима Горького, 76"
+            src="https://yandex.ru/map-widget/v1/?ll=43.989260%2C56.313553&amp;pt=43.989260%2C56.313553&amp;z=17&amp;l=map"
+            width="720" height="360" loading="lazy" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="logo" href="#top" aria-label="Шоурум брендовой одежды, наверх">Шоурум брендовой одежды<span class="accent">.</span></a>
+      <nav aria-label="Навигация в подвале"><a href="#collection">Коллекция</a><a href="#about">О шоуруме</a><a href="#lookbook">Лукбук</a><a href="#contacts">Контакты</a></nav>
+      <a class="footer-address" href="#contacts">Нижний Новгород, ул. Максима Горького, 76, 1 этаж</a>
+      <small>© 2026 Шоурум брендовой одежды</small>
+    </div>
+  </footer>
+  <dialog id="product-dialog" aria-labelledby="product-name">
+    <form method="dialog"><button class="close" aria-label="Закрыть" autofocus>×</button></form>
+    <div class="product-detail">
+      <img alt="" width="627" height="627">
+      <div><p class="eyebrow" data-field="label"></p><h2 id="product-name"></h2><p data-field="price"></p>
+        <p data-field="description"></p><dl><dt>Состав</dt><dd data-field="material"></dd><dt>Размеры</dt><dd data-field="sizes"></dd></dl>
+        <p class="fineprint">Демонстрационная модель</p>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

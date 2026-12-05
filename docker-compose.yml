@@ -1,0 +1,9 @@
+services:
+  showroom:
+    build: .
+    ports:
+      - "${PORT:-3000}:3000"
+    environment:
+      PORT: "3000"
+      SITE_URL: "${SITE_URL:-}"
+    init: true
